@@ -1,0 +1,2413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Front-End Encyclopedia (HTML + CSS + JS)</title>
+
+<style>
+/* ================================================================
+   GLOBAL BASE STYLES
+================================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f5f5f5;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* ================================================================
+   NAVIGATION PANEL
+================================================================ */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px;
+    background: #222;
+    color: white;
+    overflow-y: auto;
+    padding: 20px;
+}
+.nav h2 {
+    color: #0f0;
+    margin-bottom: 10px;
+}
+.nav a {
+    display: block;
+    color: #ddd;
+    padding: 6px 0;
+    text-decoration: none;
+}
+.nav a:hover {
+    color: #0f0;
+}
+
+/* ================================================================
+   MAIN CONTENT AREA
+================================================================ */
+.main {
+    margin-left: 300px;
+    padding: 30px;
+}
+
+/* Section boxes */
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    border-left: 6px solid #4e54c8;
+}
+
+/* Collapsible sections */
+summary {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* Code blocks */
+.code {
+    background: #1e1e1e;
+    color: #0f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    white-space: pre-wrap;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================================================================
+     NAVIGATION (Will expand as we add more parts)
+================================================================ -->
+<div class="nav">
+    <h2>📘 Encyclopedia Menu</h2>
+
+    <a href="#intro-html">HTML Introduction</a>
+    <a href="#html-tags">Important HTML Tags</a>
+
+    <!-- MORE LINKS WILL BE ADDED WHEN YOU SAY "CONTINUE" -->
+</div>
+
+<!-- ================================================================
+     MAIN CONTENT STARTS
+================================================================ -->
+<div class="main">
+
+<!-- ================================================================
+     SECTION 1 — HTML INTRODUCTION
+================================================================ -->
+<div class="section" id="intro-html">
+<details open>
+    <summary>1 — HTML Introduction</summary>
+
+    <h3>What is HTML?</h3>
+    <p>HTML is the <b>structure</b> of every webpage. It arranges content such as:</p>
+    <ul>
+        <li>Text</li>
+        <li>Images</li>
+        <li>Buttons</li>
+        <li>Forms</li>
+        <li>Videos</li>
+        <li>Layouts</li>
+    </ul>
+
+    <h3>Why HTML matters?</h3>
+    <ul>
+        <li>Defines meaning (semantics)</li>
+        <li>Essential for SEO</li>
+        <li>Essential for accessibility</li>
+        <li>Fundamental for front-end frameworks (React, Angular, Vue)</li>
+    </ul>
+
+    <h3>Basic HTML Structure</h3>
+    <pre class="code">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Page</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+</body>
+</html>
+    </pre>
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION 2 — IMPORTANT HTML TAGS
+================================================================ -->
+<div class="section" id="html-tags">
+<details>
+    <summary>2 — Important HTML Tags</summary>
+
+    <h3>2.1 — Headings (h1–h6)</h3>
+    <p><b>Used for titles and page structure.</b></p>
+    <pre class="code">
+<h1>Main Title</h1>
+<h2>Subtitle</h2>
+<h3>Section Title</h3>
+    </pre>
+
+    <h3>2.2 — Paragraph (p)</h3>
+    <pre class="code">
+<p>This is a paragraph of text.</p>
+    </pre>
+
+    <h3>2.3 — Link (a)</h3>
+    <p>Used to navigate between pages.</p>
+    <pre class="code">
+<a href="https://google.com">Go to Google</a>
+    </pre>
+
+    <h3>2.4 — Image (img)</h3>
+    <pre class="code">
+<img src="photo.jpg" alt="Description">
+    </pre>
+
+    <h3>2.5 — Lists (ul, ol, li)</h3>
+    <pre class="code">
+<ul>
+    <li>Apple</li>
+    <li>Orange</li>
+</ul>
+    </pre>
+
+    <h3>2.6 — Div (div)</h3>
+    <p>Most important layout container.</p>
+
+    <h3>2.7 — Span (span)</h3>
+    <p>Inline styling container.</p>
+
+    <h3>2.8 — Buttons (button)</h3>
+    <pre class="code">
+<button>Click Me</button>
+    </pre>
+
+    <h3>2.9 — Input & Forms</h3>
+    <pre class="code">
+<form>
+    <input type="text" placeholder="Name">
+    <button>Submit</button>
+</form>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     END OF PART 1
+================================================================ -->
+
+<!-- ================================================================
+     PART 2 — COMPLETE CSS ENCYCLOPEDIA
+================================================================ -->
+
+<div class="section" id="css-intro">
+<details open>
+    <summary>3 — Introduction to CSS</summary>
+
+    <p>CSS (Cascading Style Sheets) controls how HTML looks.  
+    It handles colors, spacing, layout, animations, responsiveness, and more.</p>
+
+    <h3>Why CSS is important?</h3>
+    <ul>
+        <li>Design & aesthetics</li>
+        <li>Responsive layouts (mobile/tablet/desktop)</li>
+        <li>Reusable UI components</li>
+        <li>Modern animations</li>
+    </ul>
+
+    <h3>Basic CSS Syntax</h3>
+    <pre class="code">
+selector {
+    property: value;
+}
+    </pre>
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — CSS SELECTORS
+================================================================ -->
+
+<div class="section" id="css-selectors">
+<details>
+    <summary>4 — CSS Selectors (How you target elements)</summary>
+
+    <h3>4.1 — Element Selector</h3>
+    <pre class="code">p { color: blue; }</pre>
+
+    <h3>4.2 — Class Selector (most common)</h3>
+    <pre class="code">.title { font-size: 24px; }</pre>
+
+    <h3>4.3 — ID Selector</h3>
+    <pre class="code">#header { background: black; }</pre>
+
+    <h3>4.4 — Attribute Selector</h3>
+    <pre class="code">input[type="text"] { border: 2px solid red; }</pre>
+
+    <h3>4.5 — Descendant</h3>
+    <pre class="code">div p { color: green; }</pre>
+
+    <h3>4.6 — Child</h3>
+    <pre class="code">div > p { color: purple; }</pre>
+
+    <h3>4.7 — Pseudo-classes</h3>
+    <pre class="code">
+a:hover { color: red; }
+input:focus { border-color: blue; }
+    </pre>
+
+    <h3>4.8 — Pseudo-elements</h3>
+    <pre class="code">
+p::first-line { font-weight: bold; }
+p::before { content: "★ "; color: gold; }
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — COLORS & BACKGROUNDS
+================================================================ -->
+<div class="section" id="css-colors">
+<details>
+    <summary>5 — Colors & Backgrounds</summary>
+
+    <h3>Color Values</h3>
+    <ul>
+        <li>Hex: <code>#ff0000</code></li>
+        <li>RGB: <code>rgb(255, 0, 0)</code></li>
+        <li>RGBA: <code>rgba(255, 0, 0, 0.5)</code> (transparent)</li>
+        <li>HSL: <code>hsl(0, 100%, 50%)</code></li>
+        <li>Named colors: <code>red, blue</code></li>
+    </ul>
+
+    <h3>Background Properties</h3>
+    <pre class="code">
+.box {
+    background-color: #4e54c8;
+    background-image: url("img.jpg");
+    background-size: cover;        /* fill container */
+    background-repeat: no-repeat;
+    background-position: center;   /* center image */
+}
+    </pre>
+
+    <h3>Gradients</h3>
+    <pre class="code">
+background: linear-gradient(45deg, red, blue);
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — TYPOGRAPHY
+================================================================ -->
+<div class="section" id="css-typography">
+<details>
+    <summary>6 — Typography (Fonts & Text)</summary>
+
+    <h3>Main properties</h3>
+    <pre class="code">
+font-family: "Arial", sans-serif;
+font-size: 20px;
+font-weight: 400;    /* 100–900 */
+font-style: italic;
+line-height: 1.5;
+letter-spacing: 1px;
+text-align: center;
+text-transform: uppercase;
+text-decoration: underline;
+    </pre>
+
+    <h3>Why they matter?</h3>
+    <ul>
+        <li><b>font-size</b> → readability</li>
+        <li><b>line-height</b> → breathing room for eyes</li>
+        <li><b>font-weight</b> → visual hierarchy</li>
+        <li><b>text-align</b> → balance</li>
+        <li><b>letter-spacing</b> → style</li>
+    </ul>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — BOX MODEL (IMPORTANT)
+================================================================ -->
+<div class="section" id="css-boxmodel">
+<details>
+    <summary>7 — Box Model</summary>
+
+    <p>Every element has:</p>
+    <ul>
+        <li>content</li>
+        <li>padding (inside spacing)</li>
+        <li>border</li>
+        <li>margin (outside spacing)</li>
+    </ul>
+
+    <pre class="code">
+.box {
+    width: 300px;
+    height: 100px;
+
+    padding: 20px;            /* inside */
+    margin: 30px;             /* outside */
+    border: 2px solid black;
+
+    border-radius: 10px;      /* rounded corners */
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — SPACING UNITS
+================================================================ -->
+<div class="section" id="css-units">
+<details>
+    <summary>8 — Units (px, %, em, rem, vh, vw)</summary>
+
+    <h3>Absolute unit</h3>
+    <ul><li><b>px</b> → exact pixel</li></ul>
+
+    <h3>Relative units</h3>
+    <ul>
+        <li><b>%</b> → relative to parent</li>
+        <li><b>em</b> → relative to element’s font-size</li>
+        <li><b>rem</b> → relative to root font-size</li>
+        <li><b>vh</b> → viewport height</li>
+        <li><b>vw</b> → viewport width</li>
+    </ul>
+
+    <pre class="code">
+width: 50%;
+font-size: 2rem;
+height: 50vh;
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — DISPLAY PROPERTY
+================================================================ -->
+<div class="section" id="css-display">
+<details>
+    <summary>9 — Display (VERY IMPORTANT)</summary>
+
+    <h3>Main values</h3>
+    <ul>
+        <li><b>block</b> → full width, starts new line</li>
+        <li><b>inline</b> → inside text (span)</li>
+        <li><b>inline-block</b> → inline but can set width/height</li>
+        <li><b>flex</b> → activates Flexbox</li>
+        <li><b>grid</b> → activates Grid</li>
+        <li><b>none</b> → hide element</li>
+    </ul>
+
+    <pre class="code">
+div { display: block; }
+span { display: inline; }
+button { display: inline-block; }
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — POSITIONING
+================================================================ -->
+<div class="section" id="css-position">
+<details>
+    <summary>10 — Position (static, relative, absolute, fixed, sticky)</summary>
+
+    <h3>10.1 static (default)</h3>
+    <pre class="code">position: static;</pre>
+
+    <h3>10.2 relative (used for absolute children)</h3>
+    <pre class="code">
+.parent {
+    position: relative;
+}
+.child {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+    </pre>
+
+    <h3>10.3 absolute</h3>
+    <p>Moves relative to nearest <b>relative/absolute/fixed</b> parent.</p>
+
+    <h3>10.4 fixed</h3>
+    <p>Stays in same place even when scrolling.</p>
+
+    <h3>10.5 sticky</h3>
+    <p>Sticks to top when user scrolls.</p>
+
+    <pre class="code">
+header {
+    position: sticky;
+    top: 0;
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — FLEXBOX (DETAILED)
+================================================================ -->
+<div class="section" id="css-flexbox">
+<details>
+    <summary>11 — Flexbox (Modern Layout System)</summary>
+
+    <h3>Activate Flexbox</h3>
+    <pre class="code">
+.container {
+    display: flex;
+}
+    </pre>
+
+    <h3>Main properties</h3>
+
+    <h4>Direction</h4>
+    <pre class="code">flex-direction: row | column;</pre>
+
+    <h4>Alignment</h4>
+    <pre class="code">
+justify-content: center;   /* horizontal */
+align-items: center;        /* vertical */
+align-content: center;      /* multi-row */
+    </pre>
+
+    <h4>Gap</h4>
+    <pre class="code">gap: 20px;</pre>
+
+    <h4>Flex Grow</h4>
+    <pre class="code">
+.item {
+    flex-grow: 1;   /* fill space */
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — GRID (DETAILED)
+================================================================ -->
+<div class="section" id="css-grid">
+<details>
+    <summary>12 — CSS Grid (The strongest layout system)</summary>
+
+    <h3>Basic grid</h3>
+    <pre class="code">
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+    </pre>
+
+    <h3>Grid areas</h3>
+    <pre class="code">
+grid-template-areas:
+    "header header header"
+    "sidebar main   ads"
+    "footer footer footer";
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — ANIMATION & TRANSITIONS
+================================================================ -->
+<div class="section" id="css-animation">
+<details>
+    <summary>13 — Animations & Transitions</summary>
+
+    <h3>Transition</h3>
+    <pre class="code">
+.box {
+    transition: 0.3s;
+}
+.box:hover {
+    transform: scale(1.1);
+}
+    </pre>
+
+    <h3>Keyframe Animations</h3>
+    <pre class="code">
+@keyframes move {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(100px); }
+}
+
+.box {
+    animation: move 2s infinite alternate;
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — CSS VARIABLES (CUSTOM PROPERTIES)
+================================================================ -->
+<div class="section" id="css-variables">
+<details>
+    <summary>14 — CSS Variables</summary>
+
+    <pre class="code">
+:root {
+    --main-color: #4e54c8;
+}
+
+.box {
+    background: var(--main-color);
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     SECTION — RESPONSIVE DESIGN (MEDIA QUERIES)
+================================================================ -->
+<div class="section" id="css-responsive">
+<details>
+    <summary>15 — Responsive Design (Media Queries)</summary>
+
+    <h3>Make layout adjust on mobile</h3>
+    <pre class="code">
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+    </pre>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 3 — FULL JAVASCRIPT ENCYCLOPEDIA
+================================================================ -->
+
+<div class="section" id="js-intro">
+<details open>
+    <summary>16 — JavaScript Introduction</summary>
+
+    <p><b>JavaScript is the programming language of the web.</b></p>
+    <p>It makes pages interactive, dynamic, and functional.</p>
+
+    <h3>Why JavaScript?</h3>
+    <ul>
+        <li>Control the DOM (HTML structure)</li>
+        <li>Handle user actions (click, type, scroll)</li>
+        <li>Fetch data from servers (APIs)</li>
+        <li>Store data (localStorage)</li>
+        <li>Create animations</li>
+        <li>Build applications (React, Angular, Vue)</li>
+    </ul>
+
+    <h3>Basic Syntax</h3>
+    <pre class="code">
+<script>
+    console.log("Hello World!");
+</script>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     VARIABLES
+================================================================ -->
+<div class="section" id="js-variables">
+<details>
+    <summary>17 — Variables (var, let, const)</summary>
+
+    <h3>let (recommended)</h3>
+    <pre class="code">let age = 25;</pre>
+
+    <h3>const (constant value)</h3>
+    <pre class="code">const PI = 3.14;</pre>
+
+    <h3>var (old, avoid using)</h3>
+    <pre class="code">var name = "John";</pre>
+
+    <h3>Why use let & const?</h3>
+    <ul>
+        <li>Block scoped</li>
+        <li>Less bugs</li>
+    </ul>
+
+</details>
+</div>
+
+<!-- ================================================================
+     DATA TYPES
+================================================================ -->
+<div class="section" id="js-types">
+<details>
+    <summary>18 — Data Types</summary>
+
+    <h3>JavaScript data types:</h3>
+    <ul>
+        <li>String → "Hello"</li>
+        <li>Number → 10</li>
+        <li>Boolean → true/false</li>
+        <li>Array → [1,2,3]</li>
+        <li>Object → {name:"John"}</li>
+        <li>null</li>
+        <li>undefined</li>
+    </ul>
+
+    <pre class="code">
+let name = "Alex";
+let age = 21;
+let isOnline = true;
+let skills = ["HTML", "CSS", "JS"];
+let user = { username: "alex", score: 50 };
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     FUNCTIONS
+================================================================ -->
+<div class="section" id="js-functions">
+<details>
+    <summary>19 — Functions</summary>
+
+    <h3>Normal function</h3>
+    <pre class="code">
+function greet() {
+    console.log("Hello");
+}
+greet();
+    </pre>
+
+    <h3>Function with parameters</h3>
+    <pre class="code">
+function add(a, b) {
+    return a + b;
+}
+console.log(add(5, 3));
+    </pre>
+
+    <h3>Arrow function (modern)</h3>
+    <pre class="code">
+const multiply = (x, y) => x * y;
+console.log(multiply(4, 2));
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     DOM MANIPULATION
+================================================================ -->
+<div class="section" id="js-dom">
+<details>
+    <summary>20 — DOM Manipulation (VERY IMPORTANT)</summary>
+
+    <h3>Selecting elements</h3>
+    <pre class="code">
+document.querySelector("h1");
+document.querySelector(".className");
+document.getElementById("idName");
+    </pre>
+
+    <h3>Changing content</h3>
+    <pre class="code">
+document.querySelector("h1").innerText = "New Title";
+    </pre>
+
+    <h3>Changing styles</h3>
+    <pre class="code">
+document.querySelector(".box").style.background = "red";
+    </pre>
+
+    <h3>Creating new elements</h3>
+    <pre class="code">
+let p = document.createElement("p");
+p.innerText = "Hello!";
+document.body.appendChild(p);
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     EVENTS
+================================================================ -->
+<div class="section" id="js-events">
+<details>
+    <summary>21 — Events (click, input, hover)</summary>
+
+    <h3>Click Event</h3>
+    <pre class="code">
+<button id="btn">Click</button>
+
+<script>
+document.getElementById("btn").addEventListener("click", () => {
+    alert("Button clicked!");
+});
+</script>
+    </pre>
+
+    <h3>Input Event</h3>
+    <pre class="code">
+<input id="inp" placeholder="Type...">
+
+<script>
+document.getElementById("inp").addEventListener("input", (e) => {
+    console.log("Typed:", e.target.value);
+});
+</script>
+    </pre>
+
+    <h3>Mouseover</h3>
+    <pre class="code">
+element.addEventListener("mouseover", () => {
+    console.log("Hovering");
+});
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     CONDITIONS
+================================================================ -->
+<div class="section" id="js-conditions">
+<details>
+    <summary>22 — Conditions (if / else)</summary>
+
+    <pre class="code">
+let score = 80;
+
+if (score > 90) console.log("A grade");
+else if (score > 75) console.log("B grade");
+else console.log("C grade");
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     LOOPS
+================================================================ -->
+<div class="section" id="js-loops">
+<details>
+    <summary>23 — Loops</summary>
+
+    <h3>For loop</h3>
+    <pre class="code">
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+    </pre>
+
+    <h3>For of (arrays)</h3>
+    <pre class="code">
+for (let skill of ["HTML", "CSS", "JS"]) {
+    console.log(skill);
+}
+    </pre>
+
+    <h3>For in (objects)</h3>
+    <pre class="code">
+let user = {name:"John", age:20};
+
+for (let key in user) {
+    console.log(key, user[key]);
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     ARRAYS
+================================================================ -->
+<div class="section" id="js-arrays">
+<details>
+    <summary>24 — Arrays</summary>
+
+    <h3>Basic example</h3>
+    <pre class="code">
+let fruits = ["apple", "banana", "orange"];
+    </pre>
+
+    <h3>Common methods</h3>
+    <pre class="code">
+fruits.push("mango");     // add end
+fruits.pop();             // remove end
+fruits.shift();           // remove first
+fruits.unshift("kiwi");   // add first
+fruits.includes("apple"); // check
+fruits.indexOf("banana"); // position
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     OBJECTS
+================================================================ -->
+<div class="section" id="js-objects">
+<details>
+    <summary>25 — Objects</summary>
+
+    <pre class="code">
+let person = {
+    name: "Alex",
+    age: 22,
+    speak: function() {
+        console.log("Hello!");
+    }
+};
+
+console.log(person.name);
+person.speak();
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     CLASSES (OOP)
+================================================================ -->
+<div class="section" id="js-classes">
+<details>
+    <summary>26 — Classes (Object Oriented JS)</summary>
+
+    <pre class="code">
+class User {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+    greet() {
+        console.log("Hi, I'm " + this.name);
+    }
+}
+
+let u = new User("Jon", 25);
+u.greet();
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     FETCH API (GET DATA FROM SERVER)
+================================================================ -->
+<div class="section" id="js-fetch">
+<details>
+    <summary>27 — Fetch API (Get data from internet)</summary>
+
+    <h3>GET request</h3>
+    <pre class="code">
+fetch("https://jsonplaceholder.typicode.com/users")
+    .then(res => res.json())
+    .then(data => console.log(data));
+    </pre>
+
+    <h3>POST request</h3>
+    <pre class="code">
+fetch("https://example.com/api", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name: "Alex" })
+})
+.then(res => res.json())
+.then(data => console.log(data));
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     LOCAL STORAGE
+================================================================ -->
+<div class="section" id="js-storage">
+<details>
+    <summary>28 — LocalStorage</summary>
+
+    <h3>Store data</h3>
+    <pre class="code">
+localStorage.setItem("theme", "dark");
+    </pre>
+
+    <h3>Get data</h3>
+    <pre class="code">
+let theme = localStorage.getItem("theme");
+    </pre>
+
+    <h3>Remove</h3>
+    <pre class="code">
+localStorage.removeItem("theme");
+    </pre>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 4 — COMPLETE LAYOUT SYSTEMS
+================================================================ -->
+
+<!-- ================================================================
+     FLEXBOX COMPLETE
+================================================================ -->
+<div class="section" id="layout-flexbox">
+<details open>
+    <summary>29 — FLEXBOX COMPLETE GUIDE</summary>
+
+    <p>Flexbox is for **1-dimensional layouts** (row OR column).  
+    It makes aligning items extremely easy.</p>
+
+    <h3>Activate Flexbox</h3>
+    <pre class="code">
+.container {
+    display: flex;
+}
+    </pre>
+
+    <!-- Direction -->
+    <h3>29.1 — flex-direction</h3>
+    <p>Controls the direction of children.</p>
+    <pre class="code">
+flex-direction: row;       /* default: left → right */
+flex-direction: row-reverse;
+flex-direction: column;    /* top → bottom */
+flex-direction: column-reverse;
+    </pre>
+
+    <!-- Wrap -->
+    <h3>29.2 — flex-wrap</h3>
+    <pre class="code">
+flex-wrap: wrap;           /* moves items to next line */
+    </pre>
+
+    <!-- Main Axis -->
+    <h3>29.3 — justify-content (main axis alignment)</h3>
+    <pre class="code">
+justify-content: flex-start;
+justify-content: center;
+justify-content: flex-end;
+justify-content: space-between;
+justify-content: space-around;
+justify-content: space-evenly;
+    </pre>
+
+    <!-- Cross Axis -->
+    <h3>29.4 — align-items (cross axis alignment)</h3>
+    <pre class="code">
+align-items: flex-start;
+align-items: center;
+align-items: flex-end;
+align-items: stretch;
+    </pre>
+
+    <!-- Gap -->
+    <h3>29.5 — gap</h3>
+    <pre class="code">
+gap: 20px;
+    </pre>
+
+    <!-- Flex grow/shrink -->
+    <h3>29.6 — flex-grow, flex-shrink, flex-basis</h3>
+    <pre class="code">
+.item {
+    flex-grow: 1;        /* expands */
+    flex-shrink: 1;      /* shrinks */
+    flex-basis: 200px;   /* initial width */
+}
+    </pre>
+
+    <!-- Shortcut -->
+    <h3>29.7 — flex (short-hand)</h3>
+    <pre class="code">
+flex: grow shrink basis;
+
+.item { flex: 1 1 200px; }
+    </pre>
+
+    <!-- Example -->
+    <h3>29.8 — Flexbox Center Everything</h3>
+    <pre class="code">
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     GRID COMPLETE
+================================================================ -->
+<div class="section" id="layout-grid">
+<details>
+    <summary>30 — CSS GRID COMPLETE GUIDE</summary>
+
+    <p>Grid is for **2-dimensional layouts** (rows AND columns).  
+    It's the most powerful layout tool in CSS.</p>
+
+    <h3>30.1 — Activate Grid</h3>
+    <pre class="code">
+.container {
+    display: grid;
+}
+    </pre>
+
+    <h3>30.2 — Create columns</h3>
+    <pre class="code">
+grid-template-columns: 200px 200px 200px;
+grid-template-columns: repeat(3, 1fr);
+grid-template-columns: 1fr 2fr 1fr;
+    </pre>
+
+    <h3>30.3 — Create rows</h3>
+    <pre class="code">
+grid-template-rows: 100px 200px;
+grid-auto-rows: minmax(100px, auto);
+    </pre>
+
+    <h3>30.4 — Gap</h3>
+    <pre class="code">
+gap: 20px;
+row-gap: 20px;
+column-gap: 20px;
+    </pre>
+
+    <h3>30.5 — Grid item placement</h3>
+    <pre class="code">
+.item {
+    grid-column: 1 / 3;    /* spans 2 columns */
+    grid-row: 1 / 2;       /* spans 1 row */
+}
+    </pre>
+
+    <h3>30.6 — Grid template areas</h3>
+    <pre class="code">
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+}
+.header  { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.footer  { grid-area: footer; }
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     POSITIONING COMPLETE
+================================================================ -->
+<div class="section" id="layout-position">
+<details>
+    <summary>31 — Positioning (static, relative, absolute, fixed, sticky)</summary>
+
+    <h3>31.1 — static</h3>
+    <pre class="code">position: static;</pre>
+
+    <h3>31.2 — relative</h3>
+    <pre class="code">
+.parent { position: relative; }
+.child  { position: absolute; }
+    </pre>
+
+    <h3>31.3 — absolute</h3>
+    <pre class="code">
+.child {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+    </pre>
+
+    <h3>31.4 — fixed</h3>
+    <pre class="code">
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+    </pre>
+
+    <h3>31.5 — sticky</h3>
+    <pre class="code">
+header {
+    position: sticky;
+    top: 0;
+}
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     REAL LAYOUT EXAMPLES
+================================================================ -->
+<div class="section" id="layout-examples">
+<details>
+    <summary>32 — Real Website Layout Examples</summary>
+
+    <!-- Card Layout -->
+    <h3>32.1 — Card Layout (Flexbox)</h3>
+    <pre class="code">
+.cards {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f3f3f3;
+}
+    </pre>
+
+    <!-- Responsive Cards -->
+    <h3>32.2 — Responsive Cards (wrap)</h3>
+    <pre class="code">
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    flex: 1 1 250px;
+}
+    </pre>
+
+    <!-- 3 Column Grid -->
+    <h3>32.3 — 3 Column Grid Layout</h3>
+    <pre class="code">
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+    </pre>
+
+    <!-- Holy Grail Layout -->
+    <h3>32.4 — Holy Grail Layout (header, sidebar, content, ads, footer)</h3>
+    <pre class="code">
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "sidebar content ads"
+        "footer footer footer";
+    grid-template-columns: 250px 1fr 200px;
+    grid-template-rows: 80px auto 80px;
+}
+.header  { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.ads     { grid-area: ads; }
+.footer  { grid-area: footer; }
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     RESPONSIVE DESIGN PATTERNS
+================================================================ -->
+<div class="section" id="layout-responsive">
+<details>
+    <summary>33 — Responsive Design Patterns</summary>
+
+    <h3>33.1 — Media Query Breakpoints</h3>
+    <pre class="code">
+/* mobile */
+@media (max-width: 600px) { }
+
+/* tablet */
+@media (max-width: 900px) { }
+
+/* laptop */
+@media (max-width: 1200px) { }
+    </pre>
+
+    <h3>33.2 — Responsive NavBar</h3>
+    <pre class="code">
+.nav { display: flex; }
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+    </pre>
+
+    <h3>33.3 — Responsive Grid</h3>
+    <pre class="code">
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+    </pre>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 5 — UI COMPONENTS ENCYCLOPEDIA
+================================================================ -->
+
+<!-- ================================================================
+     34 — BUTTONS (Primary, outline, glow, gradient)
+================================================================ -->
+<div class="section" id="ui-buttons">
+<details open>
+    <summary>34 — Buttons (Beautiful & Modern)</summary>
+
+    <h3>34.1 — Primary Button</h3>
+    <pre class="code">
+<button class="btn-primary">Click Me</button>
+
+<style>
+.btn-primary {
+    background: #4e54c8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-primary:hover {
+    background: #2b2e8a;
+}
+</style>
+    </pre>
+
+    <h3>34.2 — Outline Button</h3>
+    <pre class="code">
+<button class="btn-outline">Outline</button>
+
+<style>
+.btn-outline {
+    padding: 12px 22px;
+    border: 2px solid #4e54c8;
+    color: #4e54c8;
+    background: transparent;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+.btn-outline:hover {
+    background: #4e54c830;
+}
+</style>
+    </pre>
+
+    <h3>34.3 — Glow Button</h3>
+    <pre class="code">
+<button class="btn-glow">Glow</button>
+
+<style>
+.btn-glow {
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: #6a11cb;
+    color: white;
+    border: none;
+    box-shadow: 0 0 10px #6a11cb;
+    transition: 0.3s;
+}
+.btn-glow:hover {
+    box-shadow: 0 0 20px #6a11cb;
+}
+</style>
+    </pre>
+
+    <h3>34.4 — Gradient Button</h3>
+    <pre class="code">
+<button class="btn-grad">Gradient</button>
+
+<style>
+.btn-grad {
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    background: linear-gradient(45deg, #fc466b, #3f5efb);
+    cursor: pointer;
+}
+.btn-grad:hover {
+    opacity: 0.9;
+}
+</style>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     35 — INPUTS & FORMS
+================================================================ -->
+<div class="section" id="ui-forms">
+<details>
+    <summary>35 — Forms & Beautiful Inputs</summary>
+
+    <h3>35.1 — Modern Input</h3>
+    <pre class="code">
+<input class="input-modern" placeholder="Enter text">
+
+<style>
+.input-modern {
+    padding: 12px 15px;
+    width: 250px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+    transition: 0.2s;
+}
+.input-modern:focus {
+    border-color: #4e54c8;
+    outline: none;
+}
+</style>
+    </pre>
+
+    <h3>35.2 — Floating Label Input</h3>
+    <pre class="code">
+<div class="floating-group">
+  <input type="text" required>
+  <label>Username</label>
+</div>
+
+<style>
+.floating-group {
+    position: relative;
+    margin: 20px 0;
+}
+.floating-group input {
+    padding: 12px;
+    border: 2px solid #aaa;
+    width: 250px;
+    border-radius: 6px;
+}
+.floating-group label {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: gray;
+    transition: 0.2s;
+    pointer-events: none;
+}
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label {
+    top: -10px;
+    background: white;
+    padding: 0 5px;
+    color: #4e54c8;
+}
+</style>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     36 — CARDS (Product, Profile, Feature)
+================================================================ -->
+<div class="section" id="ui-cards">
+<details>
+    <summary>36 — Cards</summary>
+
+    <h3>36.1 — Basic Card</h3>
+    <pre class="code">
+<div class="card-basic">
+  <h3>Title</h3>
+  <p>Description here...</p>
+</div>
+
+<style>
+.card-basic {
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px #0001;
+}
+</style>
+    </pre>
+
+    <h3>36.2 — Product Card</h3>
+    <pre class="code">
+<div class="product-card">
+  <img src="https://via.placeholder.com/250">
+  <h3>Product Name</h3>
+  <p>$19.99</p>
+  <button>Buy</button>
+</div>
+
+<style>
+.product-card {
+    width: 250px;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 3px 8px #0002;
+}
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+.product-card button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+}
+</style>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     37 — NAVBARS
+================================================================ -->
+<div class="section" id="ui-navbar">
+<details>
+    <summary>37 — Navbars</summary>
+
+    <h3>37.1 — Simple Navbar</h3>
+    <pre class="code">
+<nav class="simple-nav">
+  <h2>Logo</h2>
+  <ul>
+    <li>Home</li>
+    <li>Products</li>
+    <li>About</li>
+  </ul>
+</nav>
+
+<style>
+.simple-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #4e54c8;
+    color: white;
+}
+.simple-nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+</style>
+    </pre>
+
+    <h3>37.2 — Responsive Hamburger</h3>
+    <pre class="code">
+<nav class="hamburger-nav">
+  <h2>Brand</h2>
+  <div class="menu-btn">☰</div>
+</nav>
+
+<style>
+.hamburger-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #333;
+    color: white;
+}
+.menu-btn {
+    font-size: 25px;
+    cursor: pointer;
+}
+</style>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     38 — HERO SECTION
+================================================================ -->
+<div class="section" id="ui-hero">
+<details>
+    <summary>38 — Hero Section</summary>
+
+    <pre class="code">
+<section class="hero">
+  <h1>Welcome to Our Website</h1>
+  <p>Your success begins here.</p>
+  <button class="btn-primary">Get Started</button>
+</section>
+
+<style>
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+}
+</style>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     39 — MODAL POPUP
+================================================================ -->
+<div class="section" id="ui-modal">
+<details>
+    <summary>39 — Modal Popup</summary>
+
+    <pre class="code">
+<button onclick="openModal()">Open Modal</button>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>Hello!</h2>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<style>
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: #0008;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+</style>
+
+<script>
+function openModal() {
+  document.getElementById("modal").style.display = "flex";
+}
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+</script>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     40 — TABS
+================================================================ -->
+<div class="section" id="ui-tabs">
+<details>
+    <summary>40 — Tabs</summary>
+
+    <pre class="code">
+<div class="tabs">
+  <button onclick="showTab('tab1')">Tab 1</button>
+  <button onclick="showTab('tab2')">Tab 2</button>
+</div>
+
+<div id="tab1" class="tab-content">Content 1</div>
+<div id="tab2" class="tab-content" style="display:none;">Content 2</div>
+
+<style>
+.tabs button {
+    padding: 10px;
+    border: none;
+    background: #4e54c8;
+    color: white;
+}
+.tab-content {
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+</style>
+
+<script>
+function showTab(id) {
+    document.querySelectorAll(".tab-content").forEach(t => t.style.display="none");
+    document.getElementById(id).style.display = "block";
+}
+</script>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     41 — ACCORDION (FAQ)
+================================================================ -->
+<div class="section" id="ui-accordion">
+<details>
+    <summary>41 — Accordion (FAQ)</summary>
+
+    <pre class="code">
+<button class="acc-btn">Question 1</button>
+<div class="acc-panel">Answer 1</div>
+
+<style>
+.acc-btn {
+    width: 100%;
+    padding: 15px;
+    text-align: left;
+    background: #eee;
+    border: none;
+}
+.acc-panel {
+    display: none;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+</style>
+
+<script>
+document.querySelector(".acc-btn").onclick = () => {
+    let panel = document.querySelector(".acc-panel");
+    panel.style.display = panel.style.display === "block" ? "none" : "block";
+};
+</script>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     42 — TOAST ALERTS
+================================================================ -->
+<div class="section" id="ui-toast">
+<details>
+    <summary>42 — Toast Alerts</summary>
+
+    <pre class="code">
+<button onclick="showToast()">Show Toast</button>
+
+<div id="toast" class="toast">Saved!</div>
+
+<style>
+.toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #4e54c8;
+    color: white;
+    padding: 15px;
+    border-radius: 6px;
+    display: none;
+}
+</style>
+
+<script>
+function showToast() {
+  let t = document.getElementById("toast");
+  t.style.display = "block";
+  setTimeout(() => t.style.display = "none", 2000);
+}
+</script>
+    </pre>
+
+</details>
+</div>
+
+<!-- ================================================================
+     43 — FOOTERS
+================================================================ -->
+<div class="section" id="ui-footer">
+<details>
+    <summary>43 — Footers</summary>
+
+    <pre class="code">
+<footer class="footer">
+  <p>© 2025 My Website</p>
+</footer>
+
+<style>
+.footer {
+    padding: 20px;
+    background: #333;
+    color: white;
+    text-align: center;
+}
+</style>
+    </pre>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 1 — PORTFOLIO WEBSITE
+================================================================ -->
+<div class="section" id="template-portfolio">
+<details open>
+<summary>Template 1 — Portfolio</summary>
+
+<section class="portfolio">
+  <header class="pf-header">
+    <h1>John Doe</h1>
+    <p>Frontend Developer</p>
+  </header>
+
+  <section class="pf-about">
+    <h2>About Me</h2>
+    <p>I build modern, fast and aesthetic websites using HTML, CSS and JS.</p>
+  </section>
+
+  <section class="pf-projects">
+    <h2>Projects</h2>
+    <div class="grid-3 pf-project-grid">
+      <div class="pf-card">Project 1</div>
+      <div class="pf-card">Project 2</div>
+      <div class="pf-card">Project 3</div>
+    </div>
+  </section>
+
+  <section class="pf-contact">
+    <h2>Contact</h2>
+    <button>Email Me</button>
+  </section>
+</section>
+
+<style>
+.portfolio { padding: 40px; font-family: Arial; }
+
+.pf-header { text-align: center; margin-bottom: 40px; }
+.pf-header h1 { font-size: 40px; }
+
+.pf-about, .pf-projects, .pf-contact { margin: 40px 0; }
+
+.pf-project-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.pf-card {
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #0002;
+}
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 2 — BUSINESS LANDING PAGE
+================================================================ -->
+<div class="section" id="template-landing">
+<details>
+<summary>Template 2 — Business Landing Page</summary>
+
+<header class="biz-hero">
+  <h1>Grow Your Business</h1>
+  <p>We help you reach customers faster and smarter.</p>
+  <button class="btn-grad">Get Started</button>
+</header>
+
+<section class="biz-features">
+  <h2>Our Features</h2>
+  <div class="grid-3">
+    <div class="card-basic">Fast Delivery</div>
+    <div class="card-basic">Modern Strategy</div>
+    <div class="card-basic">24/7 Support</div>
+  </div>
+</section>
+
+<section class="biz-footer">
+  <p>© 2025 Business Inc.</p>
+</section>
+
+<style>
+.biz-hero {
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+    background: linear-gradient(45deg, #1c92d2, #f2fcfe);
+}
+.biz-features { padding: 40px; text-align: center; }
+.biz-footer { padding: 20px; background: #222; color: #fff; text-align: center; }
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 3 — ECOMMERCE PRODUCT PAGE
+================================================================ -->
+<div class="section" id="template-ecommerce">
+<details>
+<summary>Template 3 — Ecommerce Product Page</summary>
+
+<div class="product-page">
+  <div class="prod-img">
+    <img src="https://via.placeholder.com/350">
+  </div>
+
+  <div class="prod-details">
+    <h1>Premium Headphones</h1>
+    <p>High quality sound, noise cancellation.</p>
+    <h2>$129.99</h2>
+    <button class="btn-primary">Add to Cart</button>
+  </div>
+</div>
+
+<style>
+.product-page {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+.prod-img img { width: 350px; border-radius: 10px; }
+.prod-details { max-width: 400px; }
+@media (max-width: 800px) {
+    .product-page { flex-direction: column; text-align: center; }
+}
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 4 — LOGIN/SIGNUP PAGE
+================================================================ -->
+<div class="section" id="template-login">
+<details>
+<summary>Template 4 — Login & Signup Page</summary>
+
+<div class="auth-container">
+  <div class="auth-box">
+    <h2>Login</h2>
+    <input class="input-modern" placeholder="Email">
+    <input class="input-modern" placeholder="Password" type="password">
+    <button class="btn-primary">Login</button>
+  </div>
+</div>
+
+<style>
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5ff;
+}
+.auth-box {
+    padding: 40px;
+    width: 300px;
+    background: white;
+    box-shadow: 0 3px 10px #0002;
+    border-radius: 12px;
+}
+.auth-box input {
+    display: block;
+    margin: 10px 0;
+    width: 100%;
+}
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 5 — ADMIN DASHBOARD
+================================================================ -->
+<div class="section" id="template-dashboard">
+<details>
+<summary>Template 5 — Admin Dashboard</summary>
+
+<div class="dashboard">
+  <aside class="dash-sidebar">
+    <h2>Dashboard</h2>
+    <ul>
+      <li>Home</li>
+      <li>Users</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <main class="dash-content">
+    <h1>Overview</h1>
+    <div class="grid-3">
+      <div class="pf-card">Users: 1200</div>
+      <div class="pf-card">Orders: 300</div>
+      <div class="pf-card">Revenue: $50K</div>
+    </div>
+  </main>
+</div>
+
+<style>
+.dashboard {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+.dash-sidebar {
+    background: #333;
+    color: white;
+    padding: 20px;
+}
+.dash-sidebar ul { list-style: none; padding: 0; }
+.dash-sidebar li { margin: 15px 0; }
+.dash-content { padding: 40px; }
+@media (max-width: 900px) {
+    .dashboard { grid-template-columns: 1fr; }
+    .dash-sidebar { display: none; }
+}
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     TEMPLATE 6 — MOBILE RESPONSIVE WEBSITE
+================================================================ -->
+<div class="section" id="template-responsive">
+<details>
+<summary>Template 6 — Responsive Website</summary>
+
+<header class="resp-header">
+  <h1>Responsive Page</h1>
+</header>
+
+<section class="resp-grid">
+  <div class="pf-card">Box 1</div>
+  <div class="pf-card">Box 2</div>
+  <div class="pf-card">Box 3</div>
+</section>
+
+<style>
+.resp-header {
+  text-align: center;
+  padding: 50px;
+  background: #4e54c8;
+  color: white;
+}
+.resp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+@media (max-width: 800px) {
+  .resp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 7 — UI/UX DESIGN PRINCIPLES
+================================================================ -->
+<div class="section" id="ux-principles">
+<details open>
+<summary>PART 7 — UI/UX Design Principles</summary>
+
+<h2>1 — Layout & Spacing</h2>
+<p>
+Consistent spacing makes a site feel organized. Use multiples of 4px or 8px.  
+Example: <code>margin: 16px; padding: 24px;</code> for consistent rhythm.
+</p>
+
+<h2>2 — Grid Systems & Alignment</h2>
+<p>
+Use CSS Grid or Flexbox to align items.  
+- Flexbox: for 1D layouts (navbars, card rows).  
+- Grid: for 2D layouts (dashboard, portfolio grids).  
+Aligning items creates visual balance and readability.
+</p>
+
+<h2>3 — Typography</h2>
+<ul>
+  <li>Use 1–2 fonts max.</li>
+  <li>Heading hierarchy: h1 > h2 > h3 (use size & weight)</li>
+  <li>Line-height: 1.4–1.6 for paragraphs.</li>
+  <li>Font pairing: Sans-serif for headings, serif for body (optional)</li>
+</ul>
+
+<h2>4 — Color Theory</h2>
+<p>
+- Use 2–3 primary colors + neutrals.  
+- Contrast: ensure text is readable on background.  
+- Accent colors: for CTAs (buttons, links).  
+- Example: #4e54c8 (primary), #f2f2f2 (background), #fc466b (accent)
+</p>
+
+<h2>5 — Buttons & Interactive Elements</h2>
+<ul>
+  <li>Use hover/focus states</li>
+  <li>Rounded corners feel friendly</li>
+  <li>Clear text & padding for clickability</li>
+  <li>Primary vs secondary actions distinguished</li>
+</ul>
+
+<h2>6 — Visual Hierarchy</h2>
+<p>
+Use size, color, and spacing to show importance:  
+- Large bold headings > medium text > small text  
+- Cards with shadows pop forward  
+- CTAs stand out with color & position
+</p>
+
+<h2>7 — Forms & Feedback</h2>
+<ul>
+  <li>Highlight focused fields</li>
+  <li>Show validation messages clearly</li>
+  <li>Use floating labels or placeholders</li>
+  <li>Group related inputs together</li>
+</ul>
+
+<h2>8 — Accessibility & Responsiveness</h2>
+<ul>
+  <li>Use semantic HTML (header, main, footer, nav)</li>
+  <li>Alt text for images</li>
+  <li>Keyboard navigation & focus states</li>
+  <li>Media queries for mobile, tablet, desktop</li>
+</ul>
+
+<h2>9 — Consistency & Branding</h2>
+<p>
+Consistent spacing, typography, colors, buttons, and iconography builds trust and professional feel.
+</p>
+
+<h2>10 — Real-World Example</h2>
+<pre class="code">
+/* Good spacing and hierarchy */
+h1 { font-size: 36px; margin-bottom: 24px; }
+h2 { font-size: 28px; margin-bottom: 16px; }
+p  { font-size: 16px; line-height: 1.5; margin-bottom: 16px; }
+
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+</pre>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 8 — INTERACTIVE EFFECTS & ANIMATIONS
+================================================================ -->
+<div class="section" id="interactive-effects">
+<details open>
+<summary>PART 8 — Animations & Interactions</summary>
+
+<h2>1 — Button Hover Effects</h2>
+<pre class="code">
+<button class="btn-hover">Hover Me</button>
+
+<style>
+.btn-hover {
+    padding: 12px 24px;
+    background: #4e54c8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-hover:hover {
+    background: #fc466b;
+    transform: scale(1.05);
+}
+</style>
+</pre>
+<p>Explanation: Transition smooths color change. Transform slightly enlarges button.</p>
+
+<h2>2 — Card Hover Lift</h2>
+<pre class="code">
+<div class="card-hover">Card</div>
+
+<style>
+.card-hover {
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card-hover:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+}
+</style>
+</pre>
+<p>Explanation: Slight lift on hover draws attention without being aggressive.</p>
+
+<h2>3 — Fade In on Scroll</h2>
+<pre class="code">
+<div class="fade-scroll">Hello Scroll!</div>
+
+<style>
+.fade-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+.fade-scroll.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.querySelectorAll('.fade-scroll').forEach(el => {
+    if(el.getBoundingClientRect().top < window.innerHeight - 50) {
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+</pre>
+<p>Explanation: Smooth fade & slide as user scrolls. Great for sections.</p>
+
+<h2>4 — Micro-interactions</h2>
+<pre class="code">
+<input type="checkbox" id="like"/>
+<label for="like" class="like-btn">❤</label>
+
+<style>
+.like-btn {
+    cursor: pointer;
+    font-size: 24px;
+    transition: transform 0.2s;
+}
+#like:checked + .like-btn {
+    transform: scale(1.5);
+    color: #fc466b;
+}
+</style>
+</pre>
+<p>Explanation: Small animations provide feedback to users, improving UX.</p>
+
+<h2>5 — Keyframe Animations</h2>
+<pre class="code">
+<div class="bounce">Bounce</div>
+
+<style>
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+.bounce {
+    display: inline-block;
+    animation: bounce 1s infinite;
+}
+</style>
+</pre>
+<p>Explanation: Keyframes allow continuous animation loops.</p>
+
+<h2>6 — Loading Spinner</h2>
+<pre class="code">
+<div class="spinner"></div>
+
+<style>
+.spinner {
+  width: 40px; height: 40px;
+  border: 4px solid #ccc;
+  border-top-color: #4e54c8;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 50px auto;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</pre>
+<p>Explanation: Shows users content is loading. Important for UX.</p>
+
+<h2>7 — Smooth Scroll for Navigation</h2>
+<pre class="code">
+<a href="#section1" class="scroll-link">Go to Section 1</a>
+
+<script>
+document.querySelectorAll('.scroll-link').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+</pre>
+<p>Explanation: Smooth scroll improves navigation feel.</p>
+
+<h2>8 — Transform & Motion Tips</h2>
+<ul>
+<li>Use <code>transform: scale, translate, rotate</code> for performance</li>
+<li>Always use <code>transition</code> for smoothness</li>
+<li>Keep animations subtle for professional look</li>
+<li>Combine with <code>opacity</code> for fade/appear effects</li>
+</ul>
+
+</details>
+</div>
+<!-- ================================================================
+     PART 9 — ADVANCED FRONT-END TECHNIQUES
+================================================================ -->
+<div class="section" id="advanced-techniques">
+<details open>
+<summary>PART 9 — Advanced Front-End Techniques</summary>
+
+<h2>1 — Dark / Light Mode Toggle</h2>
+<pre class="code">
+<button id="theme-toggle">Toggle Dark Mode</button>
+
+<style>
+:root {
+    --bg-color: #fff;
+    --text-color: #222;
+}
+[data-theme="dark"] {
+    --bg-color: #222;
+    --text-color: #fff;
+}
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.3s, color 0.3s;
+}
+</style>
+
+<script>
+const toggle = document.getElementById('theme-toggle');
+toggle.onclick = () => {
+    document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+};
+</script>
+</pre>
+<p>Explanation: CSS variables allow dynamic theming with a simple toggle.</p>
+
+<h2>2 — Sticky & Animated Navbar</h2>
+<pre class="code">
+<header class="sticky-nav">
+  <h1>My Website</h1>
+</header>
+
+<style>
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background: #4e54c8;
+    color: white;
+    padding: 15px;
+    transition: padding 0.3s, background 0.3s;
+}
+.sticky-nav.scrolled { padding: 8px; background: #2b2e8a; }
+</style>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.querySelector('.sticky-nav').classList.toggle('scrolled', window.scrollY > 50);
+});
+</script>
+</pre>
+<p>Explanation: Navbar shrinks on scroll, improving UX and visibility.</p>
+
+<h2>3 — CSS Variables & Theming</h2>
+<pre class="code">
+:root {
+    --primary: #4e54c8;
+    --secondary: #fc466b;
+    --radius: 8px;
+}
+button {
+    background: var(--primary);
+    border-radius: var(--radius);
+    color: white;
+}
+</style>
+</pre>
+<p>Explanation: Variables simplify maintaining consistent colors, spacing, and sizing.</p>
+
+<h2>4 — Responsive Design Best Practices</h2>
+<ul>
+<li>Use <code>max-width</code> or <code>min-width</code> breakpoints for layout changes</li>
+<li>Use relative units (<code>em</code>, <code>rem</code>, <code>%</code>) over pixels</li>
+<li>Test on multiple devices (mobile, tablet, desktop)</li>
+<li>Mobile-first approach recommended</li>
+<li>Flexbox & Grid for adaptive layouts</li>
+</ul>
+
+<h2>5 — Helper Classes for Faster Development</h2>
+<pre class="code">
+/* Margin / Padding Helpers */
+.m-10 { margin: 10px; }
+.p-20 { padding: 20px; }
+
+/* Text helpers */
+.text-center { text-align: center; }
+.text-bold { font-weight: bold; }
+
+/* Flex helpers */
+.flex { display: flex; }
+.flex-center { display: flex; justify-content: center; align-items: center; }
+
+/* Grid helper */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+</pre>
+<p>Explanation: Reusable helper classes speed up prototyping and development.</p>
+
+<h2>6 — Real-World Modern Website Examples</h2>
+<ul>
+<li>Landing pages: Hero + Features + CTA + Footer</li>
+<li>Dashboard: Sidebar + Cards + Responsive grids</li>
+<li>Portfolio: Hero + Projects Grid + Contact form</li>
+<li>E-commerce: Product gallery + Filters + Sticky cart button</li>
+<li>Mobile responsive: Collapse menus, stack grids, font & button scaling</li>
+</ul>
+
+<h2>7 — Tips for Professional Front-End</h2>
+<ul>
+<li>Keep consistent spacing, colors, fonts</li>
+<li>Use subtle animations for engagement</li>
+<li>Ensure accessibility: keyboard nav, alt text, color contrast</li>
+<li>Optimize assets: images, icons, and fonts</li>
+<li>Test on multiple screen sizes and browsers</li>
+</ul>
+
+</details>
+</div>
+
+</div>
+
+</body>
+</html>
